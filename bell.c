@@ -38,7 +38,7 @@ void printTable(int table[][MAX], int V, int src) {
         printf("%d\t", k);
         for (int i = 1; i <= V; i++) {
             if (table[k][i] == INT_MAX)
-                printf("∞\t");
+                printf("INF\t");
             else
                 printf("%d\t", table[k][i]);
         }
